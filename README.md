@@ -158,6 +158,23 @@ input its `value`.
    [Squadron's mission thread documentation](https://github.com/mlund01/squadron/blob/main/docs/content/cli/mission.mdx#mission-threads)
    for joining runs to a mission thread.
 
+## Restarting a mission
+
+With `mcp_url` configured, the root message has a **Restart mission** button.
+
+1. Click it; the earliest run is selected so recovery starts from the beginning.
+   Choose a later run if you want to restart a specific mission in the thread.
+2. Review or edit its prefilled inputs, then click **Start**.
+
+The gateway automatically starts a new run using the current mission definition
+and adds its link to the existing root. Messages and questions stay in that thread.
+If Squadron reports an active run with the same thread ID, the gateway refuses
+the restart and shows an error. It checks again when you submit.
+Errors appear in the modal or privately to you.
+
+Saved roots gain the button when the gateway starts. The gateway checkpoint and
+Squadron run history must still contain the conversation and selected run.
+
 ## Answering questions
 
 - A question with choices has a button per choice, or a dropdown if it allows
